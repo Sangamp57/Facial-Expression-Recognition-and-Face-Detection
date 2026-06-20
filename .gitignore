@@ -1,0 +1,39 @@
+# Large datasets
+WIDER_FACE/
+FER2013/data/
+
+# YOLO raw training results
+YOLO_Training_Result/runs/
+
+# Model weights - upload these to Google Drive instead
+*.h5
+*.keras
+*.pt
+
+# But keep small model architecture JSON
+!FER2013/models/emotiondetector.json
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Zip / archive files
+*.zip
+*.rar
+*.7z
+
+# Cache files
+*.cache
+
+# System files
+.DS_Store
+Thumbs.db

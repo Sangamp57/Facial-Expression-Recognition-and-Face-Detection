@@ -1,0 +1,11 @@
+Metric,Value
+Precision,0.8427
+Recall,0.5857
+mAP@0.5,0.6548
+mAP@0.5:0.95,0.3468
+Model,YOLOv8n
+Dataset,WIDER FACE
+Training Type,From scratch
+Epochs,100
+Image Size,640
+Batch Size,16
